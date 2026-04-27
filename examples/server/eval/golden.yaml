@@ -1,0 +1,13 @@
+name: sample-policies
+cases:
+  - question: How long do I have to return an item?
+    expectAnswerContains: ["30 days"]
+    expectCitedSources: ["refunds.md"]
+  - question: How much is overnight shipping?
+    expectAnswerContains: ["$29.95"]
+    expectCitedSources: ["shipping.md"]
+  - question: Can I return an opened personal-care item?
+    expectAnswerContains: ["personal-care"]
+    expectCitedSources: ["refunds.md"]
+  - question: What is the meaning of life?
+    expectRefusal: true

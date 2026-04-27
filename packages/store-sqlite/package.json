@@ -1,0 +1,36 @@
+{
+  "name": "@beacon/store-sqlite",
+  "version": "0.1.0",
+  "description": "SQLite + sqlite-vec + FTS5 vector store for Beacon",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "sqlite-vec": "^0.1.6"
+  },
+  "peerDependencies": {
+    "@beacon/sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@beacon/sdk": "workspace:*",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

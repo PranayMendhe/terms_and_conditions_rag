@@ -1,0 +1,2 @@
+/* Styles are inlined inside the Web Component's shadow DOM. This file is shipped for users who want to override or add their own theming around the widget host element. */
+beacon-chat { position: relative; }

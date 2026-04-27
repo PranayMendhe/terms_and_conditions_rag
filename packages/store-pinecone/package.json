@@ -1,0 +1,25 @@
+{
+  "name": "@beacon/store-pinecone",
+  "version": "0.1.0",
+  "description": "Pinecone serverless vector store for Beacon",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@pinecone-database/pinecone": "^4.0.0"
+  },
+  "peerDependencies": { "@beacon/sdk": "workspace:*" },
+  "devDependencies": {
+    "@beacon/sdk": "workspace:*",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": { "node": ">=20" }
+}

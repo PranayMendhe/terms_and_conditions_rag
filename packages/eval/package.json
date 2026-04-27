@@ -1,0 +1,26 @@
+{
+  "name": "@beacon/eval",
+  "version": "0.1.0",
+  "description": "Golden-set evaluation harness for Beacon RAG instances",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": { "beacon-eval": "./dist/cli.js" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "yaml": "^2.6.1"
+  },
+  "peerDependencies": { "@beacon/sdk": "workspace:*" },
+  "devDependencies": {
+    "@beacon/sdk": "workspace:*",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": { "node": ">=20" }
+}

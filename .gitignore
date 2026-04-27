@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets*
+
+# Local data (per-tenant SQLite DBs, ingestion outputs)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+beacon.db*
+smoke.db*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Tooling caches
+.cache/
+.turbo/
+.next/
+
+# Local Claude Code per-user settings
+.claude/settings.local.json
+
+# npm pack output
+*.tgz
